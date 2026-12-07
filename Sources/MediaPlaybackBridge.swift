@@ -33,7 +33,7 @@ final class MediaPlaybackBridge: NSObject, WKScriptMessageHandler {
     ) {
         guard let body = message.body as? [String: Any] else { return }
         let playing = body["playing"] as? Bool ?? false
-        let title = body["title"] as? String ?? "Silo Media Player"
+        let title = body["title"] as? String ?? "Siloette"
         let duration = body["duration"] as? Double ?? 0
         let currentTime = body["currentTime"] as? Double ?? 0
         let playbackRate = body["playbackRate"] as? Double ?? 1.0
@@ -62,7 +62,7 @@ final class MediaPlaybackBridge: NSObject, WKScriptMessageHandler {
         }
 
         var info: [String: Any] = [
-            MPMediaItemPropertyTitle: title.isEmpty ? "Silo Media Player" : title,
+            MPMediaItemPropertyTitle: title.isEmpty ? "Siloette" : title,
             MPMediaItemPropertyMediaType: MPMediaType.anyVideo.rawValue,
             MPNowPlayingInfoPropertyElapsedPlaybackTime: max(0, currentTime),
             MPNowPlayingInfoPropertyPlaybackRate: playing ? playbackRate : 0.0,
@@ -82,7 +82,7 @@ final class MediaPlaybackBridge: NSObject, WKScriptMessageHandler {
         guard sleepActivity == nil else { return }
         sleepActivity = ProcessInfo.processInfo.beginActivity(
             options: [.idleDisplaySleepDisabled, .userInitiated],
-            reason: "Playing media in Silo Media Player"
+            reason: "Playing media in Siloette"
         )
     }
 

@@ -55,7 +55,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let appMenu = NSMenu()
         appMenuItem.submenu = appMenu
 
-        appMenu.addItem(withTitle: "About Silo Media Player", action: #selector(NSApplication.orderFrontStandardAboutPanel(_:)), keyEquivalent: "")
+        appMenu.addItem(withTitle: "About Siloette", action: #selector(NSApplication.orderFrontStandardAboutPanel(_:)), keyEquivalent: "")
         appMenu.addItem(.separator())
 
         let reloadItem = NSMenuItem(title: "Reload", action: #selector(reloadAction), keyEquivalent: "r")
@@ -78,7 +78,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         appMenu.addItem(fullScreenItem)
 
         appMenu.addItem(.separator())
-        appMenu.addItem(withTitle: "Quit Silo Media Player", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        appMenu.addItem(withTitle: "Quit Siloette", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
 
         NSApp.mainMenu = mainMenu
     }

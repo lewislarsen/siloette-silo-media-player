@@ -9,7 +9,7 @@ enum WebDialogHelper {
         completionHandler: @escaping @MainActor @Sendable () -> Void
     ) {
         let alert = NSAlert()
-        alert.messageText = "Silo Media Player"
+        alert.messageText = "Siloette"
         alert.informativeText = message
         alert.addButton(withTitle: "OK")
         if let window {
@@ -26,7 +26,7 @@ enum WebDialogHelper {
         completionHandler: @escaping @MainActor @Sendable (Bool) -> Void
     ) {
         let alert = NSAlert()
-        alert.messageText = "Silo Media Player"
+        alert.messageText = "Siloette"
         alert.informativeText = message
         alert.addButton(withTitle: "OK")
         alert.addButton(withTitle: "Cancel")
@@ -47,7 +47,7 @@ enum WebDialogHelper {
         completionHandler: @escaping @MainActor @Sendable (String?) -> Void
     ) {
         let alert = NSAlert()
-        alert.messageText = "Silo Media Player"
+        alert.messageText = "Siloette"
         alert.informativeText = prompt
         alert.addButton(withTitle: "OK")
         alert.addButton(withTitle: "Cancel")

@@ -30,7 +30,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
 
     private let overlayView = NSView()
     private let iconView = NSImageView()
-    private let statusTitleLabel = NSTextField(labelWithString: "Silo Media Player")
+    private let statusTitleLabel = NSTextField(labelWithString: "Siloette")
     private let statusDetailLabel = NSTextField(labelWithString: "Connecting to media server…")
     private let spinner = NSProgressIndicator()
     private let buttonRow = NSStackView()
@@ -48,7 +48,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
             backing: .buffered,
             defer: false
         )
-        window.title = "Silo Media Player"
+        window.title = "Siloette"
         window.titleVisibility = .visible
         window.titlebarAppearsTransparent = true
         window.titlebarSeparatorStyle = .none
@@ -232,8 +232,8 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
     }
 
     private func showWaitingForServerOverlay() {
-        statusTitleLabel.stringValue = "Silo Media Player"
-        statusDetailLabel.stringValue = "Enter your Silo server address to get started."
+        statusTitleLabel.stringValue = "Siloette"
+        statusDetailLabel.stringValue = "Enter your Silo Server address to get started."
         spinner.stopAnimation(nil)
         spinner.isHidden = true
         retryButton.isHidden = true
@@ -244,7 +244,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
     }
 
     private func showLoadingOverlay(detail: String) {
-        statusTitleLabel.stringValue = "Silo Media Player"
+        statusTitleLabel.stringValue = "Siloette"
         statusDetailLabel.stringValue = detail
         buttonRow.isHidden = true
         spinner.isHidden = false
@@ -254,7 +254,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
     }
 
     private func showErrorOverlay(message: String) {
-        statusTitleLabel.stringValue = "Unable to Reach Silo Media Player"
+        statusTitleLabel.stringValue = "Unable to Reach Silo Server"
         statusDetailLabel.stringValue = message
         spinner.stopAnimation(nil)
         spinner.isHidden = true

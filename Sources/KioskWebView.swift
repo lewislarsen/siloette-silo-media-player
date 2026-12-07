@@ -201,7 +201,7 @@ final class KioskWebView: WKWebView {
                     var handler = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.siloMedia;
                     if (!handler) return;
                     var target = el || pickMediaElement();
-                    var title = (navigator.mediaSession && navigator.mediaSession.metadata && navigator.mediaSession.metadata.title) || document.title || 'Silo Media Player';
+                    var title = (navigator.mediaSession && navigator.mediaSession.metadata && navigator.mediaSession.metadata.title) || document.title || 'Siloette';
                     if (!target) {
                         handler.postMessage({ playing: false, title: title, duration: 0, currentTime: 0, playbackRate: 1 });
                         return;

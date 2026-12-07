@@ -5,17 +5,17 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>Silo Media Player</string>
+	<string>Siloette</string>
 	<key>CFBundleExecutable</key>
-	<string>SiloMediaPlayer</string>
+	<string>Siloette</string>
 	<key>CFBundleIconFile</key>
 	<string>AppIcon</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.silo.mediaplayer</string>
+	<string>com.siloette.app</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Silo Media Player</string>
+	<string>Siloette</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -38,7 +38,7 @@
 	<key>NSHighResolutionCapable</key>
 	<true/>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Silo Media Player requires local network access to connect to your Silo media server.</string>
+	<string>Siloette requires local network access to connect to your Silo Server.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 </dict>

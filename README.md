@@ -1,6 +1,6 @@
-# Silo Media Player
+# Siloette
 
-A standalone macOS desktop app for your Silo media server.
+An unofficial, standalone macOS client for [Silo](https://siloserver.org).
 
 ## What it does
 
@@ -13,12 +13,12 @@ A standalone macOS desktop app for your Silo media server.
 
 ## Setup
 
-1. Open `Silo Media Player.app` (or move it to `/Applications`).
-2. Enter your server hostname or IP address (like `silo.example.com` or `10.10.0.2:8090`) and click **Connect**.
+1. Open `Siloette.app` (or move it to `/Applications`).
+2. Enter your Silo Server hostname or IP address (like `silo.example.com` or `10.10.0.2:8090`) and click **Connect**.
    - `http://` is assumed if you don't type a scheme. Include `https://` if your server uses HTTPS.
-3. To switch servers later, press `Cmd+,`, go to **Silo Media Player > Change Server...** in the menu bar, or click **Change Server...** on the connection error screen.
+3. To switch servers later, press `Cmd+,`, go to **Siloette > Change Server...** in the menu bar, or click **Change Server...** on the connection error screen.
 
-> If macOS Gatekeeper blocks the app on first launch, right-click `Silo Media Player.app` and choose **Open**, or run `xattr -cr "Silo Media Player.app"`.
+> If macOS Gatekeeper blocks the app on first launch, right-click `Siloette.app` and choose **Open**, or run `xattr -cr "Siloette.app"`.
 
 ## Shortcuts and launch flags
 
@@ -31,8 +31,8 @@ A standalone macOS desktop app for your Silo media server.
 You can also set (and save) a server from the terminal:
 
 ```bash
-open "Silo Media Player.app" --args --url silo.example.com
-SILO_URL="https://silo.example.com" open "Silo Media Player.app"
+open "Siloette.app" --args --url silo.example.com
+SILO_URL="https://silo.example.com" open "Siloette.app"
 ```
 
 ## Building
@@ -43,3 +43,11 @@ Needs macOS 13+ and Xcode Command Line Tools:
 ./scripts/build.sh
 ./scripts/release-dmg.sh
 ```
+
+## Brand and trademark notice
+
+Siloette is an independent third-party project and is not affiliated with, sponsored by, or endorsed by Silo Media L.L.C.
+
+Silo, Silo Server, and the Silo logo and icon are trademarks of Silo Media L.L.C. (see the [Silo Brand Guidelines](https://siloserver.org/brand) and [TRADEMARK.md](https://github.com/Silo-Server/siloserver.org/blob/main/TRADEMARK.md)).
+
+The icon file in `assets/icon.png` is copyright © 2026 Silo Media L.L.C., all rights reserved (see [assets/NOTICE.txt](assets/NOTICE.txt)), and is not covered by an open-source license. Under Silo's brand policy, official Silo icons may not be used as a third-party app's own icon in public distributions or app stores without written permission from `trademark@siloserver.org`. Replace `assets/icon.png` with your own icon before redistributing publicly without permission.

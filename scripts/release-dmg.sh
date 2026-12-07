@@ -2,10 +2,10 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-APP_NAME="Silo Media Player"
+APP_NAME="Siloette"
 APP_BUNDLE="$ROOT_DIR/$APP_NAME.app"
 DIST_DIR="$ROOT_DIR/dist"
-DMG_PATH="$DIST_DIR/Silo-Media-Player-macOS.dmg"
+DMG_PATH="$DIST_DIR/Siloette-macOS.dmg"
 
 "$ROOT_DIR/scripts/build.sh"
 
