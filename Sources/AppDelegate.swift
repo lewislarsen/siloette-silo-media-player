@@ -55,7 +55,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let appMenu = NSMenu()
         appMenuItem.submenu = appMenu
 
-        appMenu.addItem(withTitle: "About Siloette", action: #selector(NSApplication.orderFrontStandardAboutPanel(_:)), keyEquivalent: "")
+        let aboutItem = NSMenuItem(title: "About Siloette", action: #selector(showAboutPanel), keyEquivalent: "")
+        aboutItem.target = self
+        appMenu.addItem(aboutItem)
         appMenu.addItem(.separator())
 
         let reloadItem = NSMenuItem(title: "Reload", action: #selector(reloadAction), keyEquivalent: "r")
@@ -93,5 +95,32 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     @objc private func changeServerAction() {
         mainWindowController?.promptToChangeServer()
+    }
+
+    @objc private func showAboutPanel() {
+        let credits = NSMutableAttributedString(
+            string: "An unofficial, lightweight macOS client for Silo.\n\n",
+            attributes: [
+                .foregroundColor: NSColor.labelColor,
+                .font: NSFont.systemFont(ofSize: 11)
+            ]
+        )
+
+        let disclaimer = NSAttributedString(
+            string: "Siloette is an independent third-party project and is not affiliated with, sponsored by, or endorsed by Silo Media L.L.C. Silo and the Silo logo are trademarks of Silo Media L.L.C.",
+            attributes: [
+                .foregroundColor: NSColor.secondaryLabelColor,
+                .font: NSFont.systemFont(ofSize: 10)
+            ]
+        )
+        credits.append(disclaimer)
+
+        NSApp.orderFrontStandardAboutPanel(options: [
+            .applicationName: "Siloette",
+            .applicationVersion: "1.0.1",
+            .version: "2",
+            .credits: credits
+        ])
+        NSApp.activate(ignoringOtherApps: true)
     }
 }

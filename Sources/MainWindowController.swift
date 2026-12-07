@@ -48,7 +48,7 @@ final class MainWindowController: NSWindowController, NSWindowDelegate, WKNaviga
             backing: .buffered,
             defer: false
         )
-        window.title = "Siloette"
+        window.title = "Siloette - A macOS client for Silo"
         window.titleVisibility = .visible
         window.titlebarAppearsTransparent = true
         window.titlebarSeparatorStyle = .none

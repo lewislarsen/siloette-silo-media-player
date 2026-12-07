@@ -44,6 +44,16 @@ Needs macOS 13+ and Xcode Command Line Tools:
 ./scripts/release-dmg.sh
 ```
 
+## FAQ
+
+### Why does Siloette show up as a web browser in Silo?
+
+Siloette uses a built-in macOS web view to load your Silo server, so Silo sees it the same way it would see a browser session. That keeps compatibility high while still giving you a dedicated desktop app.
+
+### Why not use a fully native client?
+
+Silo's web app is the most complete experience right now. Siloette is meant to feel like that web experience in a small, focused Mac app, without getting buried in browser tabs.
+
 ## Brand and trademark notice
 
 Siloette is an independent third-party project and is not affiliated with, sponsored by, or endorsed by Silo Media L.L.C.
